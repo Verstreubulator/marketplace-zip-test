@@ -1,3 +1,5 @@
 {
-    "name": "ZIP install test"
+    "name": "ZIP install test",
+    "zip_release": true,
+    "filename": "zip_install_test.zip"
 }
